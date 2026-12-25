@@ -1,59 +1,88 @@
+<div align="center">
+
 # Geelume ✦
 
 **Glow in your own rhythm.**
-Geelume is a mobile-first web app for managing your daily skincare routine and tracking how your skin changes over time. It can be installed on a phone as a PWA.
 
-🔗 **Live demo:** https://skincare-routine-tracker-geelume.vercel.app?
+A mobile-first web app to manage your daily skincare routine and track how your skin changes over time.
 
-## Features
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-ready-5A0FC8?logo=pwa&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green)
 
-- **Account** – sign up and log in; the home greeting uses your name.
-- **Morning and evening routines** – check off each step, see live progress, and add or delete your own steps.
-- **Daily streak** – a day counts only when both the morning and evening routines are complete.
-- **Skin Journal** – log how your skin feels each day, see a weekly chart, manage tracked concerns, and keep a photo log.
-- **Skin Health Score** – calculated from your last 7 skin logs.
-- **Product Cabinet** – search, filter by category, and add or remove skincare products.
-- **Profile** – stats overview, edit display name, log out, and reset data.
-- **Installable and offline-ready** – works as a PWA with a service worker.
+[**🔗 Live Demo**](https://skincare-routine-tracker-geelume.vercel.app)
 
-## Tech Stack
+</div>
 
-- React 18 and React Router
-- Vite
-- Plain CSS (CSS variables, responsive, mobile-first)
-- localStorage for data persistence (no backend)
-- PWA: web manifest and service worker
+---
 
-## Project Structure
+## ✨ Features
+
+| Feature | Description |
+|---|---|
+| 👤 **Account** | Sign up, log in, and get a personal greeting |
+| 🌞 **Routines** | Morning and evening checklists with live progress and custom steps |
+| 🔥 **Daily Streak** | A day counts when both routines are complete |
+| 📔 **Skin Journal** | Daily skin logs, weekly chart, tracked concerns, and photo log |
+| 💯 **Skin Health Score** | Calculated from your last 7 skin logs |
+| 🧴 **Product Cabinet** | Search, filter, add, and remove products |
+| ⚙️ **Profile** | Stats, display name, log out, and data reset |
+| 📱 **PWA** | Installable and works offline |
+
+## 🛠️ Tech Stack
+
+- **React 18** and **React Router**
+- **Vite**
+- **Plain CSS** with variables and responsive layout
+- **localStorage** for data persistence (no backend)
+- **Web manifest** and **service worker** for PWA support
+
+## 🚀 Getting Started
+
+```bash
+git clone https://github.com/gitaacahyaaa/skincare-routine-tracker.git
+cd "skincare-routine-tracker/geelume 3"
+npm install
+npm run dev
+```
+
+Then open the local URL shown in your terminal.
+
+## 📁 Project Structure
 
 ```
 src/
-├── components/   reusable UI (Button, Card, Chip, ProductCard, BottomNav)
-├── pages/        Splash, SignUp, Home, Routine, Tracker, Products, Profile
-├── hooks/        useStore (global state + localStorage)
-├── lib/          stats helpers (progress, streak, skin score)
-├── data/         seed data and constants
-└── styles/       global.css
-public/           manifest, service worker, icons
+├── components/   # Button, Card, Chip, ProductCard, BottomNav
+├── pages/        # Splash, SignUp, Home, Routine, Tracker, Products, Profile
+├── hooks/        # useStore (global state + localStorage)
+├── lib/          # progress, streak, and skin score helpers
+├── data/         # seed data and constants
+└── styles/       # global.css
+public/           # manifest, service worker, icons
 ```
 
-## Notes
+## 🗺️ Roadmap
 
-- All products and brands in the app are fictional, created for demo purposes.
-- Accounts and passwords are stored in the browser's localStorage as a simulation. This is **not** real authentication, so do not use real passwords.
-- Data lives on a single device; there is no cross-device sync yet.
+- [ ] Real authentication and cloud database (Supabase or Firebase)
+- [ ] Morning and evening reminders
+- [ ] Link cabinet products to routine steps
+- [ ] Long-term skin progress insights
 
-## Roadmap
+## 📝 Notes
 
-- Real authentication and cloud database (Supabase or Firebase)
-- Reminder notifications for morning and evening routines
-- Link products from the cabinet directly to routine steps
-- Skin progress insights over longer periods
+- All products and brands are fictional and for demo purposes only.
+- Login is a simulation stored in your browser, so **do not use a real password**.
+- Data stays on one device and does not sync.
 
-## Design
+## 🎨 Design
 
-UI designed in Figma by the author; implemented as a functional web app.
+Designed in Figma and built into a functional web app by the author.
 
-## License
+## 👩‍💻 Author
+
+**Ni Luh Gede Gita Cahya Narayani** · [@gitaacahyaaa](https://github.com/gitaacahyaaa)
+
+## 📄 License
 
 MIT
